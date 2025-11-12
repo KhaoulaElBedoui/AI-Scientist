@@ -1,0 +1,26 @@
+[
+  {
+    "Name": "adaptive_measurement",
+    "Title": "Adaptive Quantum Measurement for Dynamic Source Weighting in Information Fusion",
+    "Experiment": "Implement an adaptive measurement operator that learns to weight different sources based on their reliability. Add a measurement network that takes source representations and outputs measurement probabilities. Compare against fixed measurement strategies. Modify the QuantumSuperpositionFusion class to include a learnable measurement operator that collapses the superposition based on learned source reliabilities. Evaluate on datasets with varying noise levels across sources.",
+    "Interestingness": 7,
+    "Feasibility": 8,
+    "Novelty": 6
+  },
+  {
+    "Name": "quantum_attention",
+    "Title": "Quantum-Inspired Attention Mechanisms for Multi-Source Information Fusion",
+    "Experiment": "Develop a quantum attention mechanism where attention weights are computed using quantum interference patterns. Implement attention as constructive/destructive interference between query and key representations. Add this to the QuantumInterferenceFusion module. Compare with standard attention mechanisms and evaluate on multi-source fusion tasks with different numbers of sources.",
+    "Interestingness": 8,
+    "Feasibility": 7,
+    "Novelty": 7
+  },
+  {
+    "Name": "decoherence_regularization",
+    "Title": "Decoherence as Regularization: Quantum-Inspired Robustness in Information Fusion",
+    "Experiment": "Introduce quantum decoherence as a regularization mechanism during training. Model decoherence as gradual loss of quantum properties (phase information) during fusion. Add decoherence noise to phase encodings in QuantumSuperpositionFusion with learnable decoherence rate. Evaluate robustness to distribution shift and noisy sources. Compare regularization effect with dropout and other techniques.",
+    "Interestingness": 7,
+    "Feasibility": 8,
+    "Novelty": 8
+  }
+]
